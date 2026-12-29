@@ -384,3 +384,57 @@ html.dark .project-card .tag,
   background: rgba(244, 184, 196, 0.16);
   color: #f7c6d0;
 }
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+header,
+nav,
+main,
+section,
+.card,
+.project-card {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+main,
+section,
+.card {
+  max-width: 900px;
+  margin-inline: auto;
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.card,
+.project-card {
+  border: 1.5px solid rgba(244, 184, 196, 0.45);
+}
+
+.project-card {
+  border-radius: 16px;
+  padding: 18px;
+}
+/* إصلاح التذييل وتوازن البطاقات */
+footer {
+  clear: both;
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  margin: 48px auto 24px;
+  padding: 16px 20px;
+  text-align: center;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
