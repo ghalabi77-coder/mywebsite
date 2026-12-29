@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الشخصي | غلا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>مرحباً، أنا غلا 👋</h1>
+        <p>أهلاً بك في مساحتي الشخصية الرقمية</p>
+    </header>
+
+    <nav>
+        <nav>
+        <a href="#about">من أنا</a>
+        <a href="#skills">مهاراتي</a>
+        <a href="#contact">تواصل معي</a>
+        <button type="button" id="theme-toggle" onclick="toggleTheme()">🌙 وضع داكن</button>
+    </nav>
+    </nav>
+
+    <main>
+        <section id="projects" class="card">
+    <h2>مشاريعي</h2>
+    <div class="projects-grid">
+        <article class="project-card">
+            <h3>موقع تعريفي شخصي</h3>
+            <p>صفحة عربية متجاوبة تدعم الوضع الداكن ونموذج تواصل مرتبط بـ Formspree.</p>
+            <span class="tag">HTML • CSS • JS</span>
+        </article>
+    </div>
+</section>
+        <section id="about" class="card">
+            <h2>من أنا؟</h2>
+            <p>أنا طالبة في تخصص علوم الحاسب في جامعة الامير مساغد بن عبدالرحمن , شغوفة بالتقنية والبرمجة وتطوير المواقع. أستمتع ببناء صفحات ويب بسيطة وأنيقة، وأتعلم كل يوم أشياء جديدة في عالم التكنولوجيا.</p>
+        </section>
+
+        <section id="skills" class="card">
+            <h2>مهاراتي واهتماماتي</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>💻 تعلم البرمجة</h3>
+                    <p>كتابة الأكواد وبناء أساسيات المشاريع البرمجية.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>🎨 تصميم المواقع</h3>
+                    <p>تنسيق الصفحات باستخدام HTML و CSS بذوق هادئ.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>🚀 التكنولوجيا</h3>
+                    <p>استكشاف الأدوات الحديثة وتطوير المهارات الرقمية.</p>
+                </div>
+            </div>
+        </section>
+<section id="contact" class="card contact-box">
+            <h2>تواصل معي</h2>
+            <p>يسعدني تواصلك معي أو ترك رسالتك هنا في أي وقت!</p>
+
+           <form id="contact-form" class="contact-form" action="https://formspree.io/f/xnpvwzgj" method="POST">
+    <input type="text" id="sender-name" name="name" placeholder="اسمك" required>
+    <textarea id="sender-message" name="message" rows="4" placeholder="اكتبي رسالتك هنا..." required></textarea>
+    <button type="submit">إرسال الرسالة ✨</button>
+</form>
+
+            <p id="welcome-msg" class="hidden"></p>
+        </section>
+       
+    </main>
+
+    <footer>
+       <button type="button" id="back-to-top" onclick="scrollToTop()" title="العودة للأعلى">↑</button> 
+       <p>جميع الحقوق محفوظة © 2026 | صُنع بحب بواسطة غلا</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
